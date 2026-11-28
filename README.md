@@ -12,10 +12,10 @@ Should support any of the official game versions from EA, GOG or Steam that are 
 
 # Functionality
 While a Discord Client and the game are both running simultaneously, assuming permissions for display of game status were given by the Discord user, the player's status appears in the Discord profile:
-*The character name on one line
-*the current activity beneath (Exploration (and where), conversation (and with whom), trade, menus, etc.)
-*A changing large symbol (representing Heroic Achievements, with actual information available on mouseover)
-*a small symbol (representing the player's class, with level details available on mouseover)
+* The character name on one line
+* The current activity beneath (Exploration (and where), conversation (and with whom), trade, menus, etc.)
+* A changing large symbol (representing Heroic Achievements, with actual information available on mouseover)
+* A small symbol (representing the player's class, with level details available on mouseover)
 
 # Known limitations
 * Technically English only; localization compliance is planned for a future release.
