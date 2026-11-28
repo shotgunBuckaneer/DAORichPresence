@@ -5,10 +5,26 @@ By default, the plugin keeps track of who the player character is (their name, c
 
 # Installation
 Requires [DAOLib](https://github.com/Whocares66-Dev/DAOLib/tags) by Whocares66.
-To install, place the richpresence.dll file into the installation folder […]Dragon Age\bin_ship\daolib\plugins\richpresence\.
-To uninstall, remove the plugins\richpresence folder completely.
+To install, place the richpresence.dll file into the installation folder […]Dragon Age\bin_ship\daolib\plugins\richpresence\. Place the included discord-rpc.dll into the Dragon Age\bin_ship folder.
+To uninstall, remove the plugins\richpresence folder completely, and delete the discord-rpc.dll file.
 
-Should support any of the official game versions from EA, Gog or Steam that are also supported by DAOLib itself.
+Should support any of the official game versions from EA, GOG or Steam that are also supported by DAOLib itself, as wll as any RPC-enabled Discord client.
+
+# Functionality
+While a Discord Client and the game are both running simultaneously, assuming permissions for display of game status were given by the Discord user, the player's status appears in the Discord profile:
+*The character name on one line
+*the current activity beneath (Exploration (and where), conversation (and with whom), trade, menus, etc.)
+*A changing large symbol (representing Heroic Achievements, with actual information available on mouseover)
+*a small symbol (representing the player's class, with level details available on mouseover)
 
 # Known limitations
-* None currently.
+* Technically English only; localization compliance is planned for a future release.
+* Game Modules which skip character creation - such as Leliana's Song or The Darkspawn Chronicles, which have their own predetermined protagonists - may briefly display "Jaden" as a protagonist name and an unknown Class and Level. While some precautions were put in place for this, it may still occur; the name and class should be corrected on the next Area-Transition, however.
+
+# Source
+Available at https://github.com/shotgunBuckaneer/DAORichPresence
+However, the submodule for DAOLib is not included. To obtain the source as it was seen during development, perform the following:
+
+`git clone --recurse-submodules --branch v1.0.0 https://github.com/shotgunBuckaneer/DAORichPresence.git`
+
+Also not included on this repository are the win32-dynamic files for Discord-RPC used in this development. Obtain them from: https://github.com/discord/discord-rpc
