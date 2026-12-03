@@ -29,3 +29,10 @@ However, the submodule for DAOLib is not included. To obtain the source as it wa
 `git clone --recurse-submodules --branch v1.0.0 https://github.com/shotgunBuckaneer/DAORichPresence.git`
 
 Also not included on this repository are the win32-dynamic files for Discord-RPC used in this development. Obtain them from: https://github.com/discord/discord-rpc
+
+# Special Thanks
+- Whocares66 for making DAOLib available
+- Fozar for [Dragonborn Presence](https://github.com/Fozar/DragonbornPresence-SE), the original inspiration for this project
+
+# Note
+This utilizes the older discord-rpc.dll rather than the newer Discord SDK; this was a preference on my part as the already open-source tooling appeared easier to work with than having to first register for use of the SDK.
