@@ -4,7 +4,8 @@ A DAOLib Plugin to display the player's status in Dragon Age: Origins to Discord
 By default, the plugin keeps track of who the player character is (their name, class and level), where they are and what they are currently doing in the game, displaying it to Discord Rich Presence; changes are updated in near-real-time by listening to in-game events.
 
 # Installation
-Requires [DAOLib](https://github.com/Whocares66-Dev/DAOLib/tags) by Whocares66.
+Requires [DAOLib](https://github.com/Whocares66-Dev/DAOLib/tags) by Whocares66.<br>
+Also requires the [latest supported x86 Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).<br>
 To install, place the richpresence.dll file into the installation folder […]Dragon Age\bin_ship\daolib\plugins\richpresence\. Place the included discord-rpc.dll into the Dragon Age\bin_ship folder.
 To uninstall, remove the plugins\richpresence folder completely, and delete the discord-rpc.dll file.
 
