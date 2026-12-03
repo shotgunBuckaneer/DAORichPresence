@@ -90,12 +90,13 @@ static constexpr std::array<int, 16> s_variants{
     GUI_SLIDESHOW
 };
 
+// Determine if the GUI mode is requiree for our purposes.
 bool IsRelevantGUI(int mode)
 {
     return std::find(s_variants.begin(), s_variants.end(), mode) != s_variants.end();
 }
 
-// retrieve player character name from Token
+// retrieve player character name from Token.
 std::string PCName()
 {
     auto sPCName = dao::tlk::Resolve(L"<FullName/>");
@@ -342,7 +343,8 @@ std::string GameModeName(dao::GameMode mode)
         break;
 
     case dao::GameMode::Combat:
-        //ditto
+        //ditto; BioWare writers LOVE their chains of Dialogue->Combat->Dialogue. (ask me about my favorite
+        //Georg Zoeller rant)
         DialogueInitiator.clear();
         RetainedGM = "Fighting in " + AreaName();
         break;
@@ -483,7 +485,7 @@ extern "C" __declspec(dllexport) bool __cdecl DAOLib_Load(const dao::LoaderInfo 
                                    Discord_UpdatePresence(&presence);
                               });
 
-    // Identify dialogue event firing creature/placeable, including name as reported by NWScript
+    // Identify dialogue-event-firing creature/placeable, including name as reported by NWScript
     dao::events::OnScriptEvent(dao::script::EventType::Dialogue,
                               [](dao::ObjectId target, const dao::CScriptEvent&)
                               {
@@ -498,7 +500,7 @@ extern "C" __declspec(dllexport) bool __cdecl DAOLib_Load(const dao::LoaderInfo 
                               {
                                     guiMode = event.Integer(0);
                                     auto iGM = dao::script::api::GetGameMode();
-                                    //Double check that our  GUI switch is relevant AND that we're in GameMode GUI)
+                                    //Double check that our GUI switch is relevant AND that we're in GameMode GUI)
                                     if (IsRelevantGUI(guiMode) && iGM == 3)
                                     {
                                         sGuiMode = guiType();

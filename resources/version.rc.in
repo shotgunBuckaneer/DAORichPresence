@@ -16,7 +16,7 @@ BEGIN
             VALUE "ProductVersion", "@PROJECT_VERSION@.0"
             VALUE "OriginalFilename", "richpresence.dll"
             VALUE "InternalName", "richpresence"
-            VALUE "LegalCopyright", "Copyright © 2026"
+            VALUE "LegalCopyright", "Copyright © 2026 Patrick 'hermaen2000' Schulz"
         END
     END
     BLOCK "VarFileInfo"

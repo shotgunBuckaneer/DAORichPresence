@@ -1,3 +1,9 @@
+/*A decoupled set of functions meant for use in the entire Heroic Stats subsystem; Heroic Stats (in-game
+referred to as Heroic Achievements) are a list of statistics that track the many deeds the player character
+individually and the party collectively perform as the game session progresses, retrieved directly from
+the player creature object. Ultimately, the update is performed in richpresence.cpp via a singular
+function call.*/
+
 #include "heroicStats.h"
 
 #include "dao/generated/ScriptApi.h"
